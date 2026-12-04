@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Cable &amp; Connect - Networking Tools & Equipment</title>
+  <meta name="description" content="Shop networking tools, cables, routers,switches and racks.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">Cable <span>&amp;</span> Connect</a>
+      <button class="nav-toggle" aria-label="Toggle menu">≡</button>
+      <nav class="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="#about">About</a>
+      </nav>
+      <button class="cart-btn" data-cart-open aria-label="Open cart">
+        Cart <span class="badge" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">New networking collections. In Stock in Accra</p>
+          <h1>Tools built for a faster, stronger network.</h1>
+          <p class="lead">Professional networking tools, cables and devices - tested. reliable and ready for home, school and office setups.</p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn">Shop the collection</a>
+            <a href="#featured" class="btn btn-ghost">See bestsellers</a>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="perks">
+      <div class="container perks-grid">
+        <div><strong>Free shipping</strong><span>On orders over GHC500</span></div>
+        <div><strong>7-day return</strong><span>Prior To Inspection</span></div>
+        <div><strong>Tested &amp; checked</strong><span>Inspected and Tested before dispatch</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <h2>Bestsellers</h2>
+          <a href="shop.html" class="link">View all &rarr;</a>
+        </div>
+        <div class="grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Shop by section</h2>
+        </div>
+        <div class="category-grid" id="category-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about">
+        <h2>About us</h2>
+        <p>Cable &amp; We sell original networking tools, cables, crimpers, testers, routers, and more. For students,technicians and businesses in Accra and across Ghana. Fast delivery, fair prices and honest professional advice.</p>
+        <div style="display:flex; gap:15px; align-items:center; justify-content:center; margin-top:20px;">
+  <!-- WhatsApp Button -->
+          <a href="https://wa.me/233241530536?text=Hello%20Cable%20%26%20Connect%2C%20I%20want%20to%20ask%20about%20your%20products" target="_blank">
+           <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="Chat on WhatsApp" style="width:55px; height:55px; border-radius:50%;">
+          </a>
+
+  <!-- Mail Button - new look -->
+          <a href="mailto:papaandah2@gmail.com?subject=Enquiry%20from%20Cable%20%26%20Connect%20Website&body=Hello%20Cable%20%26%20Connect%2C%0A%0AI%20want%20to%20ask%20about..." style="display:flex; align-items:center; gap:8px; background:#EA4335; color:white; padding:12px 20px; border-radius:50px; text-decoration:none; font-weight:600; font-family:inherit;">
+           <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Mail" style="width:22px; height:22px;">
+            Send us a mail
+          </a>
+         </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Cable &amp; Connect. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="overlay" data-cart-close></div>
+  <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+    <div class="cart-head">
+      <h2>Your cart</h2>
+      <button class="icon-btn" data-cart-close aria-label="Close cart">×</button>
+    </div>
+    <ul class="cart-items" id="cart-items"></ul>
+    <div class="cart-foot">
+      <div class="cart-total"><span>Total</span><strong id="cart-total"></strong></div>
+      <button class="btn btn-block" data-checkout>Checkout</button>
+    </div>
+  </aside>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
